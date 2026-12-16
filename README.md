@@ -1,37 +1,19 @@
-# Gabriel Lomba Aguiar Costa
+# Portfolio
 
-Senior Software Engineer | NodeJS & React | Remote SaaS Builder
+https://gabriellomba.netlify.app/
 
----
+The Google Doc "Resume Gabriel Costa" is the only place where the words are edited. The page and the PDF are built from it, so they cannot disagree.
 
-## About Me
+## Update the site
 
-I'm an experienced software engineer with 8+ years in backend and full stack development, working across data infrastructure, web platforms, and proxy management systems. At Bright Data, I built scalable systems for automated web data collection and delivery, contributed to proxy tools, and supported customers on technical issues. I've also developed educational platforms used nationwide in Brazil and worked on enterprise and mobile solutions earlier in my career.
+1. Export the Doc as Word and as PDF (File > Download).
+2. `python3 build.py <resume.docx> <resume.pdf> <when the Doc was last changed>`
+3. Look at `index.html` in a browser, then commit it with the PDF.
 
-I'm passionate about clean code, performance, and solving real-world data challenges.
+The Word file is never committed. The page leaves out the phone number, but the PDF has it.
 
-## Technical Skills
-- NodeJS, React, TypeScript, Angular
-- MongoDB, SQL, Snowflake
-- AWS (S3, EC2), Docker, Kubernetes
-- Microservices, Git
-- Mocha, Test-Driven Development (TDD)
+- `template.html`: the design, photo and links. Edit this to change the look, then build again.
+- `index.html`: generated, never edit it. Its `resume-version` tells which version of the Doc it shows.
+- `build.py`: a new section in the Doc gets its own section and menu entry. A missing Summary, Skills, Work Experience or Education stops the build.
 
-## Experience Highlights
-- **Bright Data**: Built and maintained large-scale data scraping and delivery services, managed proxies, and resolved customer issues.
-- **CAEd**: Developed education-related web platforms and data migration scripts for nationwide use in Brazil.
-- **Stefanini**: Delivered custom backend and frontend solutions for enterprise clients.
-- **Smarti9**: Developed Android applications for event and resort management.
-
-## Education
-- **Bachelor's Degree in Information Systems** – Federal University of Juiz de Fora (2013–2017)
-- **Bachelor's Degree in Computer Science** – University of Virginia (2015–2016, exchange)
-
-## Contact
-- [GitHub](https://github.com/GabrielLomba)
-- [LinkedIn](https://www.linkedin.com/in/gabriel-lomba-aguiar-costa/)
-- Email: glombaaguiarcosta@gmail.com
-
----
-
-Feel free to reach out if you'd like to collaborate or learn more about my work! 
+Needs Python 3.12, nothing else. Tests: `python3 test_build.py`.
